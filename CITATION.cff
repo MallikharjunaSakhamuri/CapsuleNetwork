@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the accompanying article."
+title: "ImmuDeCaps: capsule graph networks for robust protein-ligand interaction modelling"
+abstract: >-
+  Implementation, evaluation and diagnostic code accompanying the third
+  revision of the article. Supersedes the earlier code release.
+authors:
+  - family-names: "Mallikharjuna"
+    given-names: ""
+    affiliation: "Atlantic Technological University Donegal"
+repository-code: "https://github.com/<owner>/immudecaps-r3"
+license: MIT
+date-released: 2026-12-05

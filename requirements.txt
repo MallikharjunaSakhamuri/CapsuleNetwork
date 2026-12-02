@@ -1,0 +1,11 @@
+# Versions used for every reported run. See environment.yml for the
+# conda specification, which is the one to prefer: the CUDA build of
+# PyTorch is pinned there and cannot be pinned reliably here.
+torch==2.8.0
+torch-geometric==2.8.1
+numpy==2.5.4
+pandas==3.1.1
+scipy==1.18.1
+matplotlib==3.10.8
+rdkit==2026.9.3
+requests
