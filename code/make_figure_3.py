@@ -9,7 +9,7 @@ from a design that was not built.
 
 What the implementation actually does, and what this figure shows:
 
-  1. GNN encoder, GCN or GINE layers with residual connections
+  1. GNN encoder, GINEConv layers with residual connections
   2. three per-node vote transformations, one per edge-type channel
   3. routing logits initialised from a fixed edge-type prior, not from zero
   4. agreement-based dynamic routing, two iterations
@@ -126,11 +126,11 @@ def build(outdir, annotate_changes=True):
             va='top', fontsize=6.8)
 
     box(ax, 0.108, 0.735, 0.110, 0.130,
-        'GNN encoder\n(GCN or GINE\nlayers)', fc=LEARN, dashed=True)
+        'GNN encoder\n(GINEConv\nlayers)', fc=LEARN, dashed=True)
     arrow(ax, (0.100, 0.800), (0.108, 0.800))
 
     box(ax, 0.240, 0.735, 0.110, 0.130,
-        'Primary capsules\n$K = 3$ channels', fc=BOX)
+        'Primary capsules\n$M = 3$ channels', fc=BOX)
     ax.text(0.295, 0.722, r'$U \in \mathbb{R}^{N \times 3 \times r}$',
             ha='center', va='top', fontsize=6.3)
     arrow(ax, (0.218, 0.800), (0.240, 0.800))
@@ -143,21 +143,21 @@ def build(outdir, annotate_changes=True):
     bx, bw = 0.384, 0.196
     box(ax, bx, 0.740, bw, 0.090,
         'Vote transformation\n'
-        r'$\hat{u}_k = W_k z_i,\; k \in \{P,L,I\}$',
+        r'$u_{i,p} = W_p z_i,\; p \in \{P,L,I\}$',
         fc=LEARN, dashed=True, fs=6.3)
 
     box(ax, bx, 0.615, bw, 0.100,
         'Edge-type prior on initial\n'
         r'routing logits  $b^{(0)}=(2,2,4)$' '\n'
-        'when interaction edges exist',
+        'for the complete graph',
         fc=RFC, ec=RED, fs=6.1)
     arrow(ax, (bx + bw / 2, 0.740), (bx + bw / 2, 0.715))
 
     box(ax, bx, 0.462, bw, 0.128,
         'Agreement routing, 2 iterations\n'
         r'$c=\mathrm{softmax}(b)$' '\n'
-        r'$s=\mathrm{squash}(\sum_i c_i \hat{u}_i)$' '\n'
-        r'$b \leftarrow b + \hat{u}\cdot s$',
+        r'$s=\mathrm{squash}(\sum_i c_i u_i)$' '\n'
+        r'$b \leftarrow b + u \cdot s$',
         fc=RFC, ec=RED, fs=6.1)
     arrow(ax, (bx + bw / 2, 0.615), (bx + bw / 2, 0.590))
 
