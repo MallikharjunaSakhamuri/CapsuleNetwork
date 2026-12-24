@@ -110,6 +110,16 @@ def manifests(root, out, combination):
     return s
 
 
+
+def _rel(path):
+    """Relative path where possible. On Windows, relpath raises when the file
+    and the working directory sit on different drives, so fall back to the
+    absolute path."""
+    try:
+        return os.path.relpath(path, '.')
+    except ValueError:
+        return os.path.abspath(path)
+
 def provenance(root, synth_root, out, combination, split='training'):
     """One row per synthetic graph: identity, match against real, structure."""
     aff = os.path.join(root, 'pdb_ids_Affinity')
@@ -134,7 +144,7 @@ def provenance(root, synth_root, out, combination, split='training'):
         rec = {
             'synthetic_id': name,
             'matches_real_pdb_id': name.lower() in real_ids,
-            'file': os.path.relpath(gf, '.') if os.path.exists(gf) else '',
+            'file': _rel(gf) if os.path.exists(gf) else '',
             'file_present': os.path.exists(gf),
         }
         if rec['file_present']:
