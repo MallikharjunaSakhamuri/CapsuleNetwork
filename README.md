@@ -223,8 +223,7 @@ defect is fixed here and the affected runs were repeated.
 
 ## 6. Notes on correctness
 
-Two defects were found while preparing this revision and are recorded here
-rather than silently corrected.
+Two defects were found while preparing this revision and are recorded here.
 
 **Edge features.** The graph loader read an edge length from a key named
 `length`, while the graph-construction code writes it as `distance`. Edge
