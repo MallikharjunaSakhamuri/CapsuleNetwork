@@ -1,0 +1,5 @@
+split,listed,retained,excluded
+train,9662,9312,350
+validation,903,871,32
+core,257,249,8
+holdout,3393,3232,161
