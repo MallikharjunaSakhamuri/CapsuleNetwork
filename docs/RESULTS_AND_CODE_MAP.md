@@ -140,7 +140,7 @@ quantity enters either.
 | 6.6 | Groupwise errors and counts for the subgroup claim | `groupwise_error_analysis.py` | `groupwise_subgroup_metrics.csv`, `figure_13_subgroup_error.pdf` |
 | 6.7 | Low-homology claim on the usable-graph intersection | `groupwise_error_analysis.py` | `groupwise_paired_differences.csv` |
 | 6.8 | Capacity-matched control and edge perturbation | `edge_perturbation_eval.py` | `perturbation_final.csv` |
-| 6.9 | Align Figure 14 with the Highlights | `cluster_separation_metrics.py` | `figure_14_representation_separation.pdf`, `figure_14_separation_values.csv` |
+| 6.9 | Representation separation statistics, Appendix B | `cluster_separation_metrics.py` | Silhouette scores and effective ranks reported in Table B.1 |
 
 Item 6.7 asks the sharpest question in the review, and subgroup means do not
 answer it, because every model is evaluated on the same complexes and the

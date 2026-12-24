@@ -1,0 +1,53 @@
+evaluation_set,stratum,level,model,n_complexes,MAE,RMSE,Rp,MAE_ci_low,MAE_ci_high,seeds
+core,Pfam family,seen in training,ImmuGraph,234,1.4877,1.7963,0.469,1.452,1.5237,1
+core,Pfam family,seen in training,SynImmuGraph,234,1.4702,1.7788,0.4834,1.424,1.5141,1
+core,Pfam family,seen in training,ImmuDeCaps,234,1.5277,1.8393,0.4544,1.4995,1.5564,1
+core,Pfam family,seen in training,ImmuDeCaps-CR,234,1.4511,1.7376,0.6237,1.4124,1.4881,1
+core,Pfam family,unknown,ImmuGraph,15,1.6375,2.0707,0.3099,1.4603,1.8167,1
+core,Pfam family,unknown,SynImmuGraph,15,1.5827,1.9872,0.371,1.3676,1.7963,1
+core,Pfam family,unknown,ImmuDeCaps,15,1.5509,1.9191,0.3621,1.4314,1.6689,1
+core,Pfam family,unknown,ImmuDeCaps-CR,15,1.4584,1.7132,0.5424,1.3279,1.5965,1
+core,Bemis-Murcko scaffold,seen in training,ImmuGraph,141,1.5324,1.8622,0.4422,1.4872,1.5813,1
+core,Bemis-Murcko scaffold,seen in training,SynImmuGraph,141,1.517,1.8369,0.4659,1.4555,1.5799,1
+core,Bemis-Murcko scaffold,seen in training,ImmuDeCaps,141,1.5426,1.8712,0.4294,1.5053,1.5789,1
+core,Bemis-Murcko scaffold,seen in training,ImmuDeCaps-CR,141,1.4396,1.7311,0.6183,1.3915,1.486,1
+core,Bemis-Murcko scaffold,unseen in training,ImmuGraph,108,1.4501,1.7491,0.4782,1.3995,1.4996,1
+core,Bemis-Murcko scaffold,unseen in training,SynImmuGraph,108,1.4248,1.7318,0.4895,1.3652,1.4912,1
+core,Bemis-Murcko scaffold,unseen in training,ImmuDeCaps,108,1.5112,1.808,0.4667,1.4714,1.5516,1
+core,Bemis-Murcko scaffold,unseen in training,ImmuDeCaps-CR,108,1.467,1.7428,0.6212,1.4134,1.519,1
+core,Generic scaffold,seen in training,ImmuGraph,181,1.5058,1.8279,0.4754,1.4637,1.5502,1
+core,Generic scaffold,seen in training,SynImmuGraph,181,1.4865,1.8015,0.4986,1.4343,1.5379,1
+core,Generic scaffold,seen in training,ImmuDeCaps,181,1.5186,1.8401,0.4652,1.4866,1.5501,1
+core,Generic scaffold,seen in training,ImmuDeCaps-CR,181,1.4331,1.7169,0.6404,1.3902,1.4753,1
+core,Generic scaffold,unseen in training,ImmuGraph,68,1.4725,1.7766,0.389,1.4078,1.5381,1
+core,Generic scaffold,unseen in training,SynImmuGraph,68,1.4517,1.7665,0.3979,1.3677,1.5374,1
+core,Generic scaffold,unseen in training,ImmuDeCaps,68,1.557,1.8551,0.3827,1.5082,1.6049,1
+core,Generic scaffold,unseen in training,ImmuDeCaps-CR,68,1.5004,1.7864,0.5534,1.4289,1.5675,1
+holdout,Pfam family,seen in training,ImmuGraph,2631,1.2614,1.5689,0.4337,1.2508,1.2718,1
+holdout,Pfam family,seen in training,SynImmuGraph,2631,1.2481,1.5539,0.4522,1.2363,1.2604,1
+holdout,Pfam family,seen in training,ImmuDeCaps,2631,1.2788,1.5729,0.4357,1.2712,1.2866,1
+holdout,Pfam family,seen in training,ImmuDeCaps-CR,2631,1.2317,1.5139,0.554,1.222,1.2414,1
+holdout,Pfam family,unseen in training,ImmuGraph,342,1.4231,1.7806,0.295,1.3921,1.4561,1
+holdout,Pfam family,unseen in training,SynImmuGraph,342,1.4308,1.7841,0.2879,1.3891,1.469,1
+holdout,Pfam family,unseen in training,ImmuDeCaps,342,1.3131,1.6546,0.2773,1.2906,1.3372,1
+holdout,Pfam family,unseen in training,ImmuDeCaps-CR,342,1.2113,1.5202,0.3982,1.1792,1.2404,1
+holdout,Pfam family,unknown,ImmuGraph,259,1.2976,1.6005,0.3637,1.2656,1.3285,1
+holdout,Pfam family,unknown,SynImmuGraph,259,1.2898,1.5949,0.3702,1.2501,1.329,1
+holdout,Pfam family,unknown,ImmuDeCaps,259,1.2518,1.5866,0.3641,1.2265,1.2775,1
+holdout,Pfam family,unknown,ImmuDeCaps-CR,259,1.2518,1.596,0.4286,1.2147,1.2883,1
+holdout,Bemis-Murcko scaffold,seen in training,ImmuGraph,971,1.3881,1.7208,0.403,1.3696,1.405,1
+holdout,Bemis-Murcko scaffold,seen in training,SynImmuGraph,971,1.379,1.7116,0.4142,1.3561,1.4016,1
+holdout,Bemis-Murcko scaffold,seen in training,ImmuDeCaps,971,1.3468,1.6693,0.3774,1.3334,1.3609,1
+holdout,Bemis-Murcko scaffold,seen in training,ImmuDeCaps-CR,971,1.2723,1.5818,0.4831,1.2552,1.2897,1
+holdout,Bemis-Murcko scaffold,unseen in training,ImmuGraph,2261,1.2357,1.5381,0.3845,1.2249,1.2461,1
+holdout,Bemis-Murcko scaffold,unseen in training,SynImmuGraph,2261,1.2242,1.5247,0.4025,1.2109,1.2375,1
+holdout,Bemis-Murcko scaffold,unseen in training,ImmuDeCaps,2261,1.2518,1.5444,0.3999,1.2439,1.2597,1
+holdout,Bemis-Murcko scaffold,unseen in training,ImmuDeCaps-CR,2261,1.2134,1.4946,0.5271,1.2022,1.2244,1
+holdout,Generic scaffold,seen in training,ImmuGraph,1747,1.363,1.6844,0.4027,1.3503,1.3765,1
+holdout,Generic scaffold,seen in training,SynImmuGraph,1747,1.3544,1.676,0.4167,1.3381,1.3712,1
+holdout,Generic scaffold,seen in training,ImmuDeCaps,1747,1.3178,1.6221,0.3975,1.3083,1.3269,1
+holdout,Generic scaffold,seen in training,ImmuDeCaps-CR,1747,1.2388,1.5289,0.5195,1.226,1.2516,1
+holdout,Generic scaffold,unseen in training,ImmuGraph,1485,1.1855,1.4833,0.3447,1.1737,1.1987,1
+holdout,Generic scaffold,unseen in training,SynImmuGraph,1485,1.1723,1.4664,0.3659,1.157,1.1885,1
+holdout,Generic scaffold,unseen in training,ImmuDeCaps,1485,1.2363,1.5356,0.3602,1.2265,1.2469,1
+holdout,Generic scaffold,unseen in training,ImmuDeCaps-CR,1485,1.2221,1.5123,0.4758,1.2088,1.2355,1
