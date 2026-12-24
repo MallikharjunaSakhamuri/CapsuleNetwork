@@ -25,10 +25,19 @@ timestamp. The affected runs were repeated.
 
 ## Claims withdrawn or weakened
 
-**The Edge Utilisation diagnostic is withdrawn.** It saturates in the
-reported range and is not informative. The specific values of 0.68 and 0.82
-could not be reproduced from the recorded inputs and are removed rather than
-re-derived.
+**The Edge Utilisation diagnostic is redefined, not withdrawn.** Under the
+previous clipped definition it reached its upper bound for three of the four
+models on each evaluation set and could not distinguish the size of an
+improvement. The clipping is removed from both ratio-based measures, which are
+now reported as unbounded ratios against a marked unity reference, and each
+ratio is formed once from the aggregate correlation of each configuration
+rather than averaged over per-complex ratios. Unclipped, Edge Utilisation on
+the 2016 Core Set is 1.201 for ImmuGraph, 1.228 for SynImmuGraph, 1.004 for
+ImmuDeCaps-CR and 0.819 for ImmuDeCaps. It is reported as a measure of how far
+a model's correlation depends on the presence of explicit interaction edges,
+rather than as a quantity whose higher values are uniformly favourable. The
+previously published values of 0.68 and 0.82 are superseded by this
+computation.
 
 **The claim that synthetic data harms the baseline is not supported.** Across
 three matched seeds at PLI, SynImmuGraph is ahead of ImmuGraph in direction
@@ -72,8 +81,12 @@ alongside the figure, so no number exists only inside a PDF.
 Figure 3 is redrawn. The prototype-capsule and contrastive-routing blocks
 depicted an earlier design that was never built; they are replaced by the
 edge-type prior on the initial routing logits and the agreement-routing
-update. Every other element of the figure was already correct and is
-unchanged.
+update. Its notation is aligned with the Methods in the same pass: the encoder
+names GINEConv, which every reported run uses; the capsule channel count is M,
+as in Section 4.2; the vote transformation is written u_{i,p} = W_p z_i; and
+the initial logits (2, 2, 4) are labelled as the complete-graph case, since the
+values depend on which edge types the graph contains. Every other element of
+the figure was already correct and is unchanged.
 
 ## Analyses added
 

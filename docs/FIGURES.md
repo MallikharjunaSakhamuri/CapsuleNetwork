@@ -46,9 +46,17 @@ tar czf figure_inputs.tar.gz figure_inputs
 | 5, 6: performance across the seven graph configurations | `make_figures_5_6.py` | `python make_figures_5_6.py --results "*sweep*_results.csv" --style dual --outdir figures` |
 | 7 to 10: routing distribution against performance | `make_figures_7_10.py` | `python make_figures_7_10.py --results "*sweep*_results.csv" --outdir figures` |
 | 11, 12: error by ligand-similarity quintile | `make_figures_11_12.py` | `python make_figures_11_12.py --annotations bias_annotations.csv --outdir figures` |
-| 13: error by training-overlap stratum, **six separate files**, two evaluation sets by three strata | `groupwise_error_analysis.py` | `python groupwise_error_analysis.py --annotations bias_annotations.csv --outdir figures` |
-| 14: representation separation by bias category | `cluster_separation_metrics.py` | `python cluster_separation_metrics.py --embeddings embeddings --annotations bias_annotations.csv --split core --outdir figures` |
-| 28, 29: routing coefficients and interaction-edge ablation | `make_figures_28_29.py` | `python make_figures_28_29.py --sweep "immudecaps_sweep_*_results.csv" --model ImmuDeCaps --perturbation perturbation_final.csv --outdir figures` |
+| 13, 14, 15: dataset-composition charts for protein family, ligand frequency and scaffold type | no script in this release | Produced from the superseded notebook named above. The underlying composition is tabulated by `build_bias_annotations.py`. |
+| 16 to 27: UMAP projections of the learned representations | `export_embeddings.py` | `python export_embeddings.py --split core --outdir embeddings` writes the embeddings the projections are drawn from. |
+| 28, 29: architectural bias profiles | `make_figures_28_29.py` | `python make_figures_28_29.py --sweep "immudecaps_sweep_*_results.csv" --model ImmuDeCaps --outdir figures`. Each vertex is a ratio of the aggregate correlations in `results/figures_5_6_values.csv`. |
+
+`groupwise_error_analysis.py` produces Tables 6, 7 and E.1 rather than a
+figure, together with the three supplementary analysis files in `results/`:
+`python groupwise_error_analysis.py --annotations bias_annotations.csv --outdir results`
+
+`cluster_separation_metrics.py` computes the Silhouette and effective-rank
+statistics reported in Appendix B. It also draws a representation-separation
+figure that is not used in the manuscript.
 
 Figures 11 to 13 select runs by filename. The defaults take the PLI sweep
 and the repaired seed replicates. To change which runs enter a figure,
