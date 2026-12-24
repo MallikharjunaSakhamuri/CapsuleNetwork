@@ -23,6 +23,19 @@ of the 551 exclusions carries the reason `affinity missing`; no complex was
 excluded for a graph-construction failure. The four partitions share no
 identifier, which can be verified directly from the `PDB_ID` columns.
 
-`synthetic_provenance.csv`, one row per generated graph with its identifier,
-source file and structural statistics, is written by the same script when a
-synthetic graph directory is supplied with `--synth-root`.
+## synthetic_provenance.csv
+
+One row per generated graph, 9,312 in total, written by the same script when a
+synthetic graph directory is supplied with `--synth-root`. Each row gives the
+synthetic identifier, whether that identifier corresponds to a real PDB entry,
+the source file and whether it was readable, the node and edge counts, the
+node-feature width, the mean degree, the graph combination and the
+conditioning affinity in pK units.
+
+Every row loaded successfully and carries 17-dimensional node features. No
+identifier corresponds to a real PDB entry, so the set is generated rather
+than augmented. Each identifier takes the form `<pdb_id>_synthetic`, and the
+9,312 source identifiers are exactly the 9,312 retained training complexes,
+one generated graph per source, which is the 1:1 ratio reported in Section 3.2.
+The conditioning affinity on every row equals the measured affinity of its
+source complex in `split_manifest_train.csv`.

@@ -16,6 +16,22 @@ Figures 28 and 29 are ratios of the aggregate correlations in
 `figures_5_6_values.csv`, so each vertex can be reproduced from that file by a
 single division.
 
+## Run records
+
+| File | Contents |
+|---|---|
+| `immudecaps_seedsreal_PLI_results.csv` | ImmuDeCaps, seed 2024, PLI |
+| `immudecaps_cr_seedsrealcr_PLI_results.csv` | ImmuDeCaps-CR, seed 2024, PLI |
+
+One row per run, written by the training driver from the model and training
+state rather than from constants. Each row carries the architecture and
+optimiser settings, the trainable parameter count, the curvature weight, the
+training-graph composition, the evaluation metrics on both sets, the selected
+checkpoint and the epoch it came from, and the mean routing coefficient per
+capsule channel with its standard deviation. The records for seeds 42 and 123
+were overwritten during the original runs, as noted in Table A.2 of the
+manuscript.
+
 ## Supplementary analysis files
 
 These are the files cited in Appendix E of the manuscript. They carry the
