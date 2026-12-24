@@ -153,17 +153,27 @@ def provenance(root, synth_root, out, combination, split='training'):
                     g = pickle.load(fh)
                 x = np.asarray(g.get('node_features', []))
                 ei = np.asarray(g.get('edge_index', [[], []]))
-                et = np.asarray(g.get('edge_types', []))
+                n = int(x.shape[0]) if x.ndim == 2 else 0
+                e = int(ei.shape[1]) if ei.ndim == 2 else 0
                 rec.update({
-                    'n_nodes': int(x.shape[0]) if x.ndim == 2 else 0,
+                    'n_nodes': n,
                     'n_features': int(x.shape[1]) if x.ndim == 2 else 0,
-                    'n_edges': int(ei.shape[1]) if ei.ndim == 2 else 0,
-                    'affinity_pK': float(g.get('affinity',
-                                               g.get('y', float('nan')))),
-                    'frac_inter_edges': (float((et == 2).mean())
-                                         if et.size else float('nan')),
+                    'n_edges': e,
+                    'mean_degree': round(2.0 * e / n, 4) if n else float('nan'),
+                    'stored_pdb_id': g.get('pdb_id', ''),
+                    'combination': g.get('combination', ''),
                     'load_status': 'ok',
                 })
+                # The conditioning affinity is written to a sibling file by
+                # the generator, not into the graph pickle itself.
+                af = os.path.join(d, f'{name}_affinity.pkl')
+                if os.path.exists(af):
+                    with open(af, 'rb') as fh:
+                        a = pickle.load(fh)
+                    rec['affinity_pK'] = float(a.get('affinity', float('nan')))
+                else:
+                    rec['affinity_pK'] = float('nan')
+                    rec['load_status'] = 'ok; affinity file absent'
             except Exception as e:
                 rec['load_status'] = f'unreadable: {type(e).__name__}'
         else:
