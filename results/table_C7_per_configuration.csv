@@ -1,0 +1,8 @@
+Configuration,Model,Seeds,Core RMSE,Core Rp,Holdout RMSE,Holdout Rp,Intra-protein,Intra-ligand,Protein-ligand interaction,Core n,Holdout n
+P,ImmuDeCaps,1,1.713,0.674,1.598,0.53,0.791,0.208,0.001,249,3232
+L,ImmuDeCaps,1,1.689,0.598,1.469,0.54,0.265,0.725,0.01,249,3232
+I,ImmuDeCaps,1,1.665,0.658,1.478,0.539,0.011,0.117,0.872,249,3232
+PL,ImmuDeCaps,1,1.5,0.764,1.372,0.621,0.112,0.886,0.001,249,3232
+PI,ImmuDeCaps,1,1.739,0.587,1.451,0.571,0.08,0.004,0.916,249,3232
+LI,ImmuDeCaps,1,1.726,0.693,1.498,0.604,0.002,0.0,0.998,249,3232
+PLI,ImmuDeCaps,1,1.735,0.626,1.481,0.582,0.009,0.006,0.985,249,3232

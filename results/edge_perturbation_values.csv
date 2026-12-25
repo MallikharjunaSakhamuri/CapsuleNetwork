@@ -1,0 +1,7 @@
+,,delta_rmse,delta_rmse,delta_rmse,delta_rmse,rmse,rmse,rmse,rmse
+condition,,full,no_inter,no_inter_fixed_prior,rand_intra,full,no_inter,no_inter_fixed_prior,rand_intra
+model,eval_set,,,,,,,,
+ImmuDeCaps,core,0.0,0.6222,0.6217,0.0411,1.7352,2.3574,2.3569,1.7763
+ImmuDeCaps,holdout,0.0,0.6467,0.6467,0.0473,1.4812,2.1279,2.1279,1.5285
+ImmuDeCaps-CR,core,0.0,1.1815,1.1814,-0.0133,1.6761,2.8577,2.8576,1.6629
+ImmuDeCaps-CR,holdout,0.0,1.149,1.149,-0.0141,1.5021,2.651,2.6511,1.4879

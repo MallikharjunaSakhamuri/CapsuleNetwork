@@ -1,0 +1,13 @@
+model,evaluation_set,category,n_samples,n_groups,silhouette,silhouette_q_low,silhouette_q_high,null_mean,null_p,mean_intra_distance,mean_inter_distance,separation_ratio
+ImmuDeCaps,core,Protein family,92,6,0.0147,-0.0069,0.0301,-0.064,0.0,1.6637,1.5482,0.9305
+ImmuDeCaps,core,Ligand frequency,249,4,-0.0181,-0.033,-0.0134,-0.0244,0.18,2.0566,0.6657,0.3237
+ImmuDeCaps,core,Scaffold type,249,2,0.0052,0.0002,0.0106,-0.0002,0.03,2.05,0.5172,0.2523
+ImmuDeCaps-CR,core,Protein family,92,6,0.0164,-0.0055,0.0392,-0.0647,0.0,2.1512,1.8608,0.865
+ImmuDeCaps-CR,core,Ligand frequency,249,4,-0.0115,-0.0283,-0.0069,-0.0267,0.015,2.641,0.7179,0.2718
+ImmuDeCaps-CR,core,Scaffold type,249,2,0.0012,-0.0037,0.0059,0.0002,0.36,2.5909,0.5747,0.2218
+ImmuGraph,core,Protein family,92,6,-0.0984,-0.1508,-0.0518,-0.1853,0.0,1.0602,1.3618,1.2844
+ImmuGraph,core,Ligand frequency,249,4,-0.0621,-0.0968,-0.0399,-0.0714,0.365,1.3522,0.7957,0.5884
+ImmuGraph,core,Scaffold type,249,2,0.0543,0.0292,0.0805,0.0,0.0,1.3426,0.9253,0.6892
+SynImmuGraph,core,Protein family,92,6,-0.0758,-0.1268,-0.0392,-0.1711,0.0,0.6089,0.9575,1.5725
+SynImmuGraph,core,Ligand frequency,249,4,-0.0372,-0.0806,-0.0328,-0.0689,0.06,0.8215,0.2661,0.324
+SynImmuGraph,core,Scaffold type,249,2,0.0081,-0.0011,0.0192,0.0,0.145,0.8104,0.2352,0.2902
