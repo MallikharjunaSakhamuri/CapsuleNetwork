@@ -20,8 +20,8 @@ single division.
 
 | File | Contents |
 |---|---|
-| `immudecaps_seedsreal_PLI_results.csv` | ImmuDeCaps, seed 2024, PLI |
-| `immudecaps_cr_seedsrealcr_PLI_results.csv` | ImmuDeCaps-CR, seed 2024, PLI |
+| `immudecaps_seedsreal_PLI_results.csv` | ImmuDeCaps, seed 2024, PLI. The best epoch and epochs completed are the seed-2024 row of Table A.2. |
+| `immudecaps_cr_seedsrealcr_PLI_results.csv` | ImmuDeCaps-CR, seed 2024, PLI. The best epoch and epochs completed are the seed-2024 row of Table A.2. |
 
 One row per run, written by the training driver from the model and training
 state rather than from constants. Each row carries the architecture and
@@ -36,10 +36,10 @@ manuscript.
 
 | File | Contents |
 |---|---|
-| `gamma_selection_replicated.csv` | Curvature-weight sweep over 0.0, 0.3, 1.0, 2.0 and 3.0 at seeds 42, 123 and 2024. **Validation metrics only**: no evaluation-set column exists in this file, so the sweep could not have been informed by either test set. Ten rows from the superseded mixed-composition runs are retained for completeness; the fifteen real-only runs are those whose checkpoint name contains `sweep_`, `sweep_cr_`, `seedsreal_`, `seedsrealcr_` or `gsreal`. |
-| `edge_perturbation_values.csv` | Section 6.5 edge-perturbation analysis: RMSE and change in RMSE under the full graph, interaction edges removed, interaction edges removed with the routing prior held fixed, and intra-molecular edges randomised. |
-| `representation_separation_values.csv` | Appendix B: Silhouette scores by protein family, ligand frequency and scaffold type on the 2016 Core Set, with label-permutation null means, permutation p-values, bootstrap quantiles and intra- and inter-group distances. |
-| `table_C7_per_configuration.csv` | Per-configuration metrics and routing coefficients for ImmuDeCaps across the seven graph configurations. |
+| `gamma_selection_replicated.csv` | The curvature-weight sensitivity analysis of Table A.3: five settings, 0.0, 0.3, 1.0, 2.0 and 3.0, at seeds 42, 123 and 2024. **Validation metrics only**: no evaluation-set column exists in this file, so the sweep could not have been informed by either test set. Ten rows from the superseded mixed-composition runs are retained for completeness; the fifteen real-only runs are those whose checkpoint name contains `sweep_`, `sweep_cr_`, `seedsreal_`, `seedsrealcr_` or `gsreal`. |
+| `edge_perturbation_values.csv` | The Subsection 6.5 edge-perturbation analysis: RMSE and change in RMSE under the full graph, interaction edges removed, interaction edges removed with the routing prior held fixed, and intra-molecular edges randomised. |
+| `representation_separation_values.csv` | The Table B.1 statistics: Silhouette scores by protein family, ligand frequency and scaffold type on the 2016 Core Set, with label-permutation null means, permutation p-values, bootstrap quantiles and intra- and inter-group distances. |
+| `table_C7_per_configuration.csv` | Table C.7: per-configuration metrics and routing coefficients for ImmuDeCaps across the seven graph configurations. |
 
 ## Supplementary analysis files
 
