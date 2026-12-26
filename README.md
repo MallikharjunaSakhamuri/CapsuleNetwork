@@ -69,7 +69,7 @@ manuscript describes three. Both defects are disclosed in
 
 | File | Figures |
 |---|---|
-| `docs/Figure_3_revised.pptx` | Figure 3, the architecture diagram. Editable source; `make_figure_3.py` is an earlier rendering kept for reference. |
+| `block_diagram/Figure_3_revised.pptx` | Figure 3, the architecture diagram. Editable source; slide 2 is the published version. `make_figure_3.py` is an earlier rendering kept for reference. |
 | `make_figures_5_6.py` | Figures 5 and 6, performance across the seven graph configurations. |
 | `make_figures_7_10.py` | Figures 7 to 10, routing distribution against performance. |
 | `make_figures_11_12.py` | Figures 11 and 12, error by ligand-similarity quintile. |

@@ -42,7 +42,7 @@ tar czf figure_inputs.tar.gz figure_inputs
 
 | Figure | Script | Command |
 |---|---|---|
-| 3, architecture | `make_figure_3.py` | superseded by `Figure_3_revised.pptx`; the script is kept only for reference |
+| 3, architecture | `block_diagram/Figure_3_revised.pptx`, slide 2 | the published figure; `make_figure_3.py` is an earlier rendering kept for reference |
 | 5, 6: performance across the seven graph configurations | `make_figures_5_6.py` | `python make_figures_5_6.py --results "*sweep*_results.csv" --style dual --outdir figures` |
 | 7 to 10: routing distribution against performance | `make_figures_7_10.py` | `python make_figures_7_10.py --results "*sweep*_results.csv" --outdir figures` |
 | 11, 12: error by ligand-similarity quintile | `make_figures_11_12.py` | `python make_figures_11_12.py --annotations bias_annotations.csv --outdir figures` |

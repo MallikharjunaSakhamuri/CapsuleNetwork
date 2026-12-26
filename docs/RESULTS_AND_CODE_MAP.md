@@ -40,7 +40,7 @@ under item 6.
 | 2.4 | All three loss terms | `immudecaps_capacity_v2.py` | README section 6 |
 | 2.5 | The generator | `gan_conditional_wgan_gp.py` | response to Comment 3 |
 | 2.6 | Initial routing logits and the beta adjustment | `immudecaps_capacity_v2.py` | Equation 11 |
-| 2.7 | Reconcile Figure 3 | `docs/Figure_3_revised.pptx` | Figure 3 |
+| 2.7 | Reconcile Figure 3 | `block_diagram/Figure_3_revised.pptx`, slide 2 | Figure 3 |
 
 On 2.4: the objective is
 
